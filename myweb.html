@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swayam | Portfolio</title>
+
+    <style>
+        :root {
+            --bg: #0b0b0b;
+            --card: #151515;
+            --accent: linear-gradient(90deg, #6a11cb, #2575fc);
+            --text: #eaeaea;
+            --muted: #9a9a9a;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        /* Header */
+        header {
+            margin-bottom: 60px;
+        }
+
+        header h1 {
+            font-size: 42px;
+            background: var(--accent);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        header p {
+            color: var(--muted);
+            margin-top: 10px;
+            font-size: 18px;
+        }
+
+        /* Sections */
+        section {
+            background: var(--card);
+            padding: 30px;
+            border-radius: 14px;
+            margin-bottom: 30px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        section h2 {
+            margin-bottom: 15px;
+            font-size: 24px;
+            background: var(--accent);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Education list */
+        ul {
+            list-style: none;
+        }
+
+        ul li {
+            margin-bottom: 15px;
+        }
+
+        /* Skills */
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .badge {
+            padding: 8px 14px;
+            background: #222;
+            border-radius: 20px;
+            font-size: 14px;
+            border: 1px solid #333;
+            transition: all 0.3s ease;
+        }
+
+        .badge:hover {
+            background: #2575fc;
+            color: #fff;
+            border-color: #2575fc;
+        }
+
+        /* Contact */
+        .contact a {
+            color: #6aa9ff;
+            text-decoration: none;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Swayam</h1>
+        <p>Second Year Engineering Student | Tech Enthusiast</p>
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+        <p>
+            I am a second-year engineering student at Shah & Anchor Engineering College.
+            I have a strong interest in programming, problem-solving, and data-driven technologies.
+            I focus on building strong fundamentals and long-term skills rather than shortcuts.
+        </p>
+    </section>
+
+    <section>
+        <h2>Education</h2>
+        <ul>
+            <li>
+                <strong>Bachelor of Engineering</strong><br>
+                Shah & Anchor Engineering College<br>
+                CGPA (Till 3rd Semester): <strong>8.66</strong>
+            </li>
+            <li>
+                <strong>Schooling</strong><br>
+                Narayana E-Techno School, Marol
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Skills</h2>
+        <div class="skills">
+            <span class="badge">Python</span>
+            <span class="badge">Java</span>
+            <span class="badge">MySQL</span>
+            <span class="badge">DSA</span>
+            <span class="badge">Web Scraping</span>
+            <span class="badge">Pandas</span>
+            <span class="badge">NumPy</span>
+        </div>
+    </section>
+
+    <section>
+        <h2>Projects</h2>
+        <p>
+            Currently working on projects related to automation,
+            data analysis, and problem-solving.
+            Projects will be added as they are finalized.
+        </p>
+    </section>
+
+    <section class="contact">
+        <h2>Contact</h2>
+        <p>
+            Email: <a href="mailto:swayam2464@gmail.com">swayam2464@gmail.com</a><br>
+            GitHub: <a href="https://github.com/swayamworks" target="_blank">github.com/swayamworks</a><br>
+            LinkedIn:
+            <a href="https://www.linkedin.com/in/swayam-netke-983a02250/" target="_blank">
+                linkedin.com/in/swayam-netke
+            </a>
+        </p>
+    </section>
+
+    <footer>
+        © 2026 Swayam. Built from scratch.
+    </footer>
+
+</div>
+
+</body>
+</html>
